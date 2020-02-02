@@ -26,6 +26,6 @@ valet xdebug --remote_autostart=[true/false]
 
 To use Xdebug with PhpStorm you don't have to configure anything. Just run `valet xdebug on` and click the Xdebug button on the top right:
 
-![xdebug-phpstorm](images/xdebug-phpstorm.png)
+![xdebug-phpstorm](https://github.com/weprovide/valet-plus/blob/master/images/xdebug-phpstorm.png)
 
 Then install [Xdebug helper](https://chrome.google.com/webstore/detail/xdebug-helper/eadndfjplgieldjbigjakmdgkmoaaaoc) for Chrome and enable it when viewing the page you want to use Xdebug on.
