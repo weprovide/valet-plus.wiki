@@ -26,3 +26,7 @@ Here are a few key differences compared to the original Valet:
 - Redis
 - Elasticsearch (optional)
 - Many more features outlined below...
+
+## Valet Documentation
+
+Documentation for Valet can be found on the [Laravel website](https://laravel.com/docs/valet).
