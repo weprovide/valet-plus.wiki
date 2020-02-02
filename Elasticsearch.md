@@ -1,5 +1,3 @@
-## Elasticsearch
-
 Elasticsearch 2.4 can be installed using:
 
 ```
