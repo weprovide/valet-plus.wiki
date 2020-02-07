@@ -17,3 +17,9 @@
 > :heavy_exclamation_mark: Please check the issue queue for [existing bugs](https://github.com/weprovide/valet-plus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Abug+label%3A2.x) if Valet+ is not working correctly after install. Valet+ uses many dependencies and can break as these dependencies develop.
 
 > :information_source: Valet+ will automatically start its daemon each time your machine boots. There is no need to run `valet start` or `valet install` ever again once the initial Valet+ installation is complete.
+
+# Laravel Valet to Valet+
+To install valet-plus after having installed Laravel valet. Please follow the following steps.
+
+1. Remove the valet package `composer remove laravel/valet`.
+2. Follow the installation instructions.
