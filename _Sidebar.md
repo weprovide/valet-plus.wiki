@@ -1,5 +1,6 @@
   * [Home](https://github.com/weprovide/valet-plus/wiki)
   * [Installation](https://github.com/weprovide/valet-plus/wiki/Installation)
+    * [Upgrading](https://github.com/weprovide/valet-plus/wiki/Upgrading)
   * [Serving Sites](https://github.com/weprovide/valet-plus/wiki/Serving-sites)
     * [TLS & HTTPS](https://github.com/weprovide/valet-plus/wiki/TLS-&-HTTPS)
     * [Drivers](https://github.com/weprovide/valet-plus/wiki/Drivers)
