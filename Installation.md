@@ -5,7 +5,7 @@
 3. Install PHP 7.2 using Homebrew via `brew install valet-php@7.2`.
 4. Link your PHP version using the `brew link valet-php@7.2 --force` command.
 
-> :warning: Sometimes you need to restart all terminal windows for the link to take effect after install.
+> :warning: Sometimes you need to restart all terminal windows for the link to take effect after install. Especially if you just installed a homebrew PHP version for the first time.
 
 5. Install Composer using Homebrew via `brew install composer`.
 6. Install Valet+ with Composer via `composer global require weprovide/valet-plus`.
