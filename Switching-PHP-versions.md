@@ -1,5 +1,7 @@
 Switch PHP version using `valet use <version>` command:
 
+> :warning: Sometimes you need to restart all terminal windows for the link to take effect after install. Especially if you just installed a homebrew PHP version for the first time.
+
 ```
 valet use 5.6
 ```
