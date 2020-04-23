@@ -9,6 +9,7 @@
     * [Ioncube](https://github.com/weprovide/valet-plus/wiki/Ioncube)
     * [Xdebug](https://github.com/weprovide/valet-plus/wiki/Xdebug)
   * [Database](https://github.com/weprovide/valet-plus/wiki/Database)
+  * [Environment variables](https://github.com/weprovide/valet-plus/wiki/Environment-variables)
   * [Devtools & Binaries](https://github.com/weprovide/valet-plus/wiki/Devtools-&-Binaries)
   * [Logging](https://github.com/weprovide/valet-plus/wiki/Logging)
   * [Redis](https://github.com/weprovide/valet-plus/wiki/Redis)
