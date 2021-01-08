@@ -1,6 +1,6 @@
 > :heavy_exclamation_mark: Please check the issue queue for [existing bugs](https://github.com/weprovide/valet-plus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Abug+label%3A2.x) if Valet+ is not working correctly after install. Valet+ uses many dependencies and can break as these dependencies develop.
 
-> :heavy_exclamation_mark: If you're encountering bugs related to linking binaries. Please check all known linking errors.
+> :heavy_exclamation_mark: If you're encountering bugs related to linking binaries. Please check [all known linking errors](https://github.com/weprovide/valet-plus/wiki/Linking-errors).
 
 > :warning: Valet+ requires macOS and [Homebrew](https://brew.sh/). Before installation, you should make sure that no other programs such as Apache or Nginx are binding to your local machine's port 80.
 
