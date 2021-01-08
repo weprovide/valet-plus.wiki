@@ -17,3 +17,4 @@
   * [Elasticsearch](https://github.com/weprovide/valet-plus/wiki/Elasticsearch)
   * [Automatic configuration (beta)](https://github.com/weprovide/valet-plus/wiki/Automatic-configuration-%5Bbeta%5D)
   * [File locations](https://github.com/weprovide/valet-plus/wiki/File-locations)
+  * [Linking Errors](https://github.com/weprovide/valet-plus/wiki/Linking-errors)
