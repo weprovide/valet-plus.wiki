@@ -25,3 +25,7 @@ valet use 7.3
 ```
 valet use 7.4
 ```
+
+```
+valet use 8.0
+```
