@@ -14,7 +14,7 @@ curl localhost:9200
 ### Switching Elasticsearch version
 
 Elasticsearch 7 is installed by default with the command above. You can alternatively install other versions with the switch command.
-Check your Magento version and the supported Elasticsearch versions at http://devdocs.magento.com/guides/v2.1/config-guide/elasticsearch/es-overview.html.
+Check your Magento version and the supported Elasticsearch versions at https://devdocs.magento.com/guides/v2.4/install-gde/system-requirements.html.
 
 Switch Elasticsearch version using one of these commands:
 
