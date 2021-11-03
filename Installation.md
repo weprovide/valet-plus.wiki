@@ -6,8 +6,8 @@
 
 1. Install or update [Homebrew](https://brew.sh/) to the latest version using `brew update`.
 3. Add the Homebrew PHP tap for Valet+ via `brew tap henkrehorst/php`.
-3. Install PHP 7.2 using Homebrew via `brew install valet-php@7.2`.
-4. Link your PHP version using the `brew link valet-php@7.2 --force` command.
+3. Install PHP 7.3 using Homebrew via `brew install valet-php@7.3`.
+4. Link your PHP version using the `brew link valet-php@7.3 --force` command.
 
 > :warning: Sometimes you need to restart all terminal windows for the link to take effect after install. Especially if you just installed a homebrew PHP version for the first time.
 
