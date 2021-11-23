@@ -3,3 +3,5 @@ Valet+ has a built-in binary of [ngrok](https://ngrok.com/). With ngrok you can 
 ```
 valet share
 ```
+
+When you first use ngrok, you might need to update the binary or set up your account (it's free unless you want uber functionalities). Just follow the instructions.
