@@ -4,6 +4,7 @@
   * [Serving Sites](https://github.com/weprovide/valet-plus/wiki/Serving-sites)
     * [TLS & HTTPS](https://github.com/weprovide/valet-plus/wiki/TLS-&-HTTPS)
     * [Drivers](https://github.com/weprovide/valet-plus/wiki/Drivers)
+    * [Sharing](https://github.com/weprovide/valet-plus/wiki/Sharing)
   * [Switching PHP version](https://github.com/weprovide/valet-plus/wiki/Switching-PHP-versions)
   * PECL
     * [Ioncube](https://github.com/weprovide/valet-plus/wiki/Ioncube)
