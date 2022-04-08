@@ -16,6 +16,7 @@
   * [Redis](https://github.com/weprovide/valet-plus/wiki/Redis)
   * [Mailhog](https://github.com/weprovide/valet-plus/wiki/Mailhog)
   * [Elasticsearch](https://github.com/weprovide/valet-plus/wiki/Elasticsearch)
+  * [RabbitMQ](https://github.com/weprovide/valet-plus/wiki/RabbitMQ)
   * [Automatic configuration (beta)](https://github.com/weprovide/valet-plus/wiki/Automatic-configuration-%5Bbeta%5D)
   * [File locations](https://github.com/weprovide/valet-plus/wiki/File-locations)
   * [Linking Errors](https://github.com/weprovide/valet-plus/wiki/Linking-errors)
