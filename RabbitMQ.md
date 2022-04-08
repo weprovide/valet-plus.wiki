@@ -13,7 +13,7 @@ After installation you can find configuration files at the following location.
 /usr/local/etc/rabbitmq/rabbitmq-env.conf
 ```
 
-You don't need to changes any configuration, this is optional. If you don't you can reach RabbitMQ's interface at http://localhost:15672/ with  default username `guest` and password `guest`.
+You don't need to change any configuration, this is optional. If you don't you can reach RabbitMQ's interface at http://localhost:15672/ with  default username `guest` and password `guest`.
 
 If you use Magento 2 you can configure RabbitMQ in `app/etc/env.php` for queues as followed.
 ```php
