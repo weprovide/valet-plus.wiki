@@ -25,3 +25,11 @@ To install valet-plus after having installed Laravel valet. Please follow the fo
 
 1. Remove the valet package `composer remove laravel/valet`.
 2. Follow the installation instructions.
+
+
+# Installation config
+When installing you can use parameters to choose which database application you wish to use.
+
+* `valet install` (default: installs mysql 5.7)
+* `valet install --with-mysql-8` (installs mysql 8)
+* `valet install --with-mariadb` (installs mariadb)
