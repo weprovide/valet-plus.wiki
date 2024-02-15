@@ -12,7 +12,7 @@ To install valet-plus after having installed Laravel valet. Please follow the fo
 
 
 ## Installation options
-Run `valet-plus install --help` to see all available installation options. When installing you can use parameters to choose which database application you wish to use.
+Run `valet-plus install --help` to see all available installation options. [Mailhog](https://github.com/weprovide/valet-plus/wiki/Mailhog) will be installed by default. When installing you can use parameters to choose which database application you wish to use.
 
 * `valet-plus install` (default: installs mysql 5.7)
 * `valet-plus install --with-mysql80` (installs mysql 8.0)
