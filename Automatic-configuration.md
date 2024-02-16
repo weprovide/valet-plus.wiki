@@ -6,5 +6,7 @@ valet-plus configure
 
 ### Supported systems
 
-* Magento 2
-* Shopware 5
+* Magento 2\
+  creates `app/etc/env.php`
+* Shopware 5\
+  creates `/.env`
