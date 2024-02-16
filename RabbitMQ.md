@@ -1,8 +1,13 @@
 Valet+ facilitates installing RabbitMQ with the following command.
 ```
-valet-plus rabbitmq install
+valet-plus rabbitmq on
+```
+Disable RabbitMQ with the following command.
+```
+valet-plus rabbitmq off
 ```
 
+## Manual installation
 You don't require Valet+ to run RabbitMQ and you can install it yourself too with the following command (at time of writing).
 ```
 brew install rabbitmq
@@ -14,6 +19,8 @@ After installation you can find configuration files at the following location.
 ```
 
 You don't need to change any configuration, this is optional. If you don't, you can reach RabbitMQ's interface at http://localhost:15672/ with  default username `guest` and password `guest`.
+
+## Use RabbitMQ with Magento 2
 
 If you use Magento 2 you can configure RabbitMQ in `app/etc/env.php` for queues as followed.
 ```php
