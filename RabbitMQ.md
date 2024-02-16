@@ -7,11 +7,6 @@ Disable RabbitMQ with the following command.
 valet-plus rabbitmq off
 ```
 
-## Manual installation
-You don't require Valet+ to run RabbitMQ and you can install it yourself too with the following command (at time of writing).
-```
-brew install rabbitmq
-```
 
 After installation you can find configuration files at the following location.
 ```
@@ -19,6 +14,17 @@ After installation you can find configuration files at the following location.
 ```
 
 You don't need to change any configuration, this is optional. If you don't, you can reach RabbitMQ's interface at http://localhost:15672/ with  default username `guest` and password `guest`.
+
+
+
+
+## Manual installation
+You don't require Valet+ to run RabbitMQ and you can install it yourself too with the following command (at time of writing).
+```
+brew install rabbitmq
+```
+
+
 
 ## Use RabbitMQ with Magento 2
 
