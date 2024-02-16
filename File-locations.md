@@ -1,9 +1,16 @@
 ## Log locations
 
-The `nginx-error.log`, `php.log` and `mysql.log` are located at `~/.valet/Log`.
+```
+valet-plus log
+```
 
-Other logs are located at `/usr/local/var/log`
+The command above will provide information about the location of supported log files.
+
 
 ## PHP.ini location
 
-The PHP.ini location is `/usr/local/etc/valet-php/VERSION/php.ini`.
+```
+php --ini
+```
+
+The command above will provide information about the `php.ini` file location. Typically something like `/usr/local/etc/php/8.1/php.ini`. 
