@@ -1,6 +1,6 @@
 Valet+ facilitates installing RabbitMQ with the following command.
 ```
-valet rabbitmq install
+valet-plus rabbitmq install
 ```
 
 You don't require Valet+ to run RabbitMQ and you can install it yourself too with the following command (at time of writing).
