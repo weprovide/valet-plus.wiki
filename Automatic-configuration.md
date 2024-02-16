@@ -9,4 +9,4 @@ valet-plus configure
 * Magento 2\
   creates `app/etc/env.php`
 * Shopware 5\
-  creates `/.env`
+  creates `.env`
