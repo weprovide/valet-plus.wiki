@@ -3,6 +3,7 @@ You can choose your from the following supported RDBMS-es during [installation](
 * MySQL 8.0
 * MySQL 8.1
 * MariaDB
+
 Valet+ automatically installs MySQL 5.7 with 5.6 compatibility mode included. It includes a tweaked `my.cnf` which is aimed at improving speed. 
 
 Username: `root`
