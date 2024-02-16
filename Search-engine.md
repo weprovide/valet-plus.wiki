@@ -4,6 +4,8 @@ Valet+ supports the following search engines.
 * Elasticsearch 6 (using Docker)
 * Opensearch (latest version available with Brew)
 
+Running Elasticsearch requires Docker. No worries, it's still blazing fast. You can use [Docker Desktop](https://docs.docker.com/desktop/install/mac-install/).
+
 With the following command you can install the search engine or switch between them.
 
 ```
