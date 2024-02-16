@@ -12,13 +12,19 @@ Password: `root`
 ## Change password
 
 ```
-valet-plus db password|pwd <old> <new>
+valet-plus db password <old> <new>
+```
+```
+valet-plus db pwd <old> <new>
 ```
 
 ## List databases
 
 ```
-valet-plus db list|ls
+valet-plus db list
+```
+```
+valet-plus db ls
 ```
 
 ## Creating databases
@@ -60,7 +66,10 @@ When no name is given it'll try to find the closest git repository directory nam
 ## Exporting databases
 
 ```
-valet-plus db dump|export <filename> <database>
+valet-plus db export <filename> <database>
+```
+```
+valet-plus db dump <filename> <database>
 ```
 
 When no database name is given it'll try to find the closest git repository directory name. When it can't find one it'll use the current working directory name.
