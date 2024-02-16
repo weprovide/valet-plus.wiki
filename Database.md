@@ -15,7 +15,7 @@ valet-plus db password|pwd <old> <new>
 valet-plus db list|ls
 ```
 
-### Creating databases
+## Creating databases
 
 ```
 valet-plus db create
@@ -27,7 +27,7 @@ valet-plus db create <name>
 When no name is given it'll try to find the closest git repository directory name. When it can't find one it'll use the current working directory name.
 
 
-### Dropping databases
+## Dropping databases
 
 ```
 valet-plus db drop
@@ -38,8 +38,7 @@ valet-plus db drop <name>
 
 When no name is given it'll try to find the closest git repository directory name. When it can't find one it'll use the current working directory name.
 
-
-### Resetting databases
+## Resetting databases
 
 Drop and create a new database.
 
@@ -52,7 +51,7 @@ valet-plus db reset <name>
 
 When no name is given it'll try to find the closest git repository directory name. When it can't find one it'll use the current working directory name.
 
-### Exporting databases
+## Exporting databases
 
 ```
 valet-plus db dump|export <filename> <database>
@@ -64,7 +63,7 @@ When no filename is given it will use `<database>-<date>.sql.gz`. Optionally you
 
 All database exports are gzipped.
 
-### Importing databases
+## Importing databases
 
 Import a database with progress bar.
 
