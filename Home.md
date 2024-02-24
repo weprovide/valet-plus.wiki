@@ -16,7 +16,7 @@ In other words, a blazing fast development environment. Valet+ provides a great 
 Here are a few key differences compared to the original Valet:
 
 * Nginx config optimization
-* PHP extensions (opcache, yaml, apcu, imagick)
+* PHP extensions (yaml, apcu, ds, imagick)
 * MySQL (mysql@5.7, mysql@8.0, mysql@8.1, mariadb)
 * Mailhog (on/off mode)
 * Varnish (on/off mode)
