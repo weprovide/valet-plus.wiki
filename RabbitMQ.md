@@ -19,7 +19,7 @@ You don't need to change any configuration, this is optional. If you don't, you 
 
 
 ## Manual installation
-You don't require Valet+ to run RabbitMQ. you can install it yourself too with the following command (at time of writing).
+You don't require Valet+ to run RabbitMQ. You can install it yourself too with the following command (at time of writing).
 ```
 brew install rabbitmq
 ```
