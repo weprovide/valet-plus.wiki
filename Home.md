@@ -1,9 +1,8 @@
-Valet+ is a development environment for macOS. No Vagrant, no Docker, no `/etc/hosts` file.
+Valet+ is a development environment for macOS. 
 
 ## Valet vs. Valet+
 
 Valet+ is a shell upon [Laravel Valet](https://github.com/laravel/valet). Valet+ adds functionality to Valet with a goal of making things even simpler and faster. We are very grateful to the Laravel team for providing the base that we built Valet+ upon, see the [Laravel website](https://laravel.com/docs/valet).
-
 
 ## Why Valet/Valet+?
 
@@ -25,7 +24,7 @@ Here are a few key differences compared to the original Valet:
 * Xdebug (on/off mode)
 * Memcache (on/off mode)
 * Elasticsearch v6, v7, v8 (on/off mode) using Docker
-* Opensearch (on/off mode)
+* Opensearch v2 (on/off mode) using Docker
 * Rewrite/unrewrite public domain to local environment
-* Binaries (magerun, magerun2, drush, wp-cli)
+* Binaries (magerun, magerun2, drush, wp-cli, shopware-cli)
 
